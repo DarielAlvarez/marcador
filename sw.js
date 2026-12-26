@@ -1,8 +1,9 @@
 /* Service worker del Marcador.
    Para forzar que todos los dispositivos descarguen una versión nueva, cambia el número de CACHE. */
 const CACHE = 'marcador-v1';
-const PAGE = './marcador.html';
+const PAGE = './index.html';
 const ASSETS = [
+  './',
   PAGE,
   './manifest.webmanifest',
   './icon-192.png',
@@ -41,7 +42,7 @@ self.addEventListener('fetch', (e) => {
           if (res && res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
           return res;
         })
-        .catch(() => caches.match(req).then((r) => r || caches.match(PAGE)))
+        .catch(() => caches.match(req, { ignoreSearch: true }).then((r) => r || caches.match(PAGE)))
     );
     return;
   }
