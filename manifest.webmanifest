@@ -1,10 +1,10 @@
 {
-  "id": "./Marcador3.html",
+  "id": "./index.html",
   "name": "Marcador",
   "short_name": "Marcador",
   "description": "Marcador de partidas con estadísticas, perfiles, equipos y ranking.",
   "lang": "es",
-  "start_url": "./Marcador3.html",
+  "start_url": "./marcador.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#1b1b22",
