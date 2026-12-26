@@ -1,7 +1,7 @@
 /* Service worker del Marcador.
    Para forzar que todos los dispositivos descarguen una versión nueva, cambia el número de CACHE. */
 const CACHE = 'marcador-v1';
-const PAGE = './Marcador3.html';
+const PAGE = './marcador.html';
 const ASSETS = [
   PAGE,
   './manifest.webmanifest',
